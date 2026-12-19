@@ -871,6 +871,18 @@ namespace esphome
 
         void BalboaSpa::decodeState()
         {
+            // LOCAL PATCH: capture spa state (hold detection)
+            if (input_queue.size() > 12)
+            {
+                if (input_queue[5] != spaState.spa_state || input_queue[12] != spaState.hold_timer)
+                {
+                    ESP_LOGI(TAG, "Spa/state: spa_state=0x%02X hold_timer_byte=%u",
+                             input_queue[5], input_queue[12]);
+                }
+                spaState.spa_state = input_queue[5];
+                spaState.hold_timer = input_queue[12];
+            }
+
             // 25:Flag Byte 20 - Set Temperature
             float temp_read = 0.0f;
 
