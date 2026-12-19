@@ -67,6 +67,7 @@ namespace esphome
       void disable_filter2();
       void toggle_light();
       void toggle_light2();
+      void toggle_hold();  // LOCAL PATCH: toggle item 0x3C (Hold mode)
       void toggle_jet1();
       void toggle_jet2();
       void toggle_jet3();
