@@ -26,6 +26,8 @@ class SpaState {
             target_temp = NAN;
             current_temp = NAN;
             reminder = 0;
+            spa_state = 0;
+            hold_timer = 0;
         }
         uint8_t jet1 :2;
         uint8_t jet2 :2;
@@ -44,6 +46,10 @@ class SpaState {
         float target_temp;
         float current_temp;
         uint8_t reminder;
+        // LOCAL PATCH: status byte 0 (0x00 running, 0x01 initializing, 0x05 hold, 0x17 test)
+        uint8_t spa_state;
+        // LOCAL PATCH: status byte 7, believed to be hold minutes remaining while in hold
+        uint8_t hold_timer;
 };
 }  // namespace balboa_spa
 }  // namespace esphome
