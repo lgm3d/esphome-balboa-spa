@@ -345,6 +345,12 @@ namespace esphome
             send_command = 0x12;
         }
 
+        // LOCAL PATCH: toggle item 0x3C = Hold mode (pauses pumps/heater; pack times it out)
+        void BalboaSpa::toggle_hold()
+        {
+            send_command = 0x3C;
+        }
+
         void BalboaSpa::toggle_jet1()
         {
             send_command = 0x04;
