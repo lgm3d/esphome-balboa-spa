@@ -1,3 +1,5 @@
+> **Fork note (lgm3d):** this fork adds **Hold mode** support (detection, minutes remaining, enter/exit) tested on a Balboa BP20 (WRBP20B). See [HOLD_MODE_NOTES.md](HOLD_MODE_NOTES.md) for protocol findings, YAML, and a caution about toggle `0x01`. Everything else is upstream [brianfeucht/esphome-balboa-spa](https://github.com/brianfeucht/esphome-balboa-spa).
+
 ## Component for Balboa Spa
 This project is based on the UART reader from [Dakoriki/ESPHome-Balboa-Spa](https://github.com/Dakoriki/ESPHome-Balboa-Spa)
 
