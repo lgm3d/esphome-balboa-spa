@@ -68,6 +68,7 @@ namespace esphome
       void toggle_light();
       void toggle_light2();
       void toggle_hold();  // LOCAL PATCH: toggle item 0x3C (Hold mode)
+      void normal_operation();  // LOCAL PATCH: toggle item 0x01 (Normal Operation: exits Hold/Priming)
       void toggle_jet1();
       void toggle_jet2();
       void toggle_jet3();
