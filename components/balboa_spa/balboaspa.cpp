@@ -351,6 +351,12 @@ namespace esphome
             send_command = 0x3C;
         }
 
+        // LOCAL PATCH: toggle item 0x01 = Normal Operation (exits Hold / Priming)
+        void BalboaSpa::normal_operation()
+        {
+            send_command = 0x01;
+        }
+
         void BalboaSpa::toggle_jet1()
         {
             send_command = 0x04;
